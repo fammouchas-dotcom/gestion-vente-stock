@@ -1,0 +1,13 @@
+# Dépendances pour l'application de Gestion de Vente et Stock
+
+# Interface Graphique
+PySimpleGUI>=4.60.5
+
+# Pour compiler en EXE (optionnel)
+PyInstaller>=6.0.0
+
+# Base de données (SQLite3 est inclus avec Python)
+# sqlite3 est un module standard de Python
+
+# Autres utilitaires
+python-dateutil>=2.8.2
